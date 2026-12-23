@@ -19,7 +19,8 @@ function validate(data){
  check(keys.map(String).includes(k)&&obj(v))
  for(const [field,x] of Object.entries(v)){
  if(['text','review','guess'].includes(field))check(typeof x==='string')
- else if(field==='done')check(typeof x==='boolean')
+ else if(field==='step')check(Number.isInteger(x)&&x>=0&&x<=4)
+ else if(field==='done'||field==='focus')check(typeof x==='boolean')
  else if(field==='stage')check(Number.isInteger(x)&&x>=0&&x<=3)
  else if(field==='due')check(Number.isInteger(x)&&x>=0&&x<100000)
  else throw Error('Campo inválido')

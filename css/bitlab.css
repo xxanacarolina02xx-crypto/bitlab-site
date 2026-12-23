@@ -94,3 +94,19 @@ nav[hidden]{display:none}
 #mode{margin-right:auto;color:#405476}
 input[type=password],input[type=file]{display:block;font:inherit;width:100%;max-width:440px;padding:10px;margin:12px 0;border-radius:8px;border:1px solid #a8bbdf}
 #result{color:#17449b}
+.steps,.move,.patterns{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0}
+.move{justify-content:space-between}
+.move button{margin:0}
+.steps button{font-size:14px;border-radius:8px;padding:8px 11px;background:#edf3ff;color:#254684}
+.steps [aria-pressed=true]{background:#174cd6;color:white}
+.patterns code{background:white;font-size:16px;border:1px solid #c3d9fa;padding:6px}
+.patterns b{color:#145bc4}
+.invalid{text-decoration:line-through;opacity:.55}
+dialog p{color:#30435f;line-height:1.7}
+dialog summary:before{content:"＋ ";color:#174cd6}
+dialog details[open]>summary:before{content:"− "}
+dialog button:disabled{opacity:.45}
+dialog table{width:100%;text-align:left;background:white;border-collapse:collapse}
+dialog td,dialog th{padding:6px;border:1px solid #ccd9f1}
+dialog input[type=text]{display:block;width:100%;margin-top:12px;font:inherit;padding:9px}
+dialog input[type=range]{width:100%}
